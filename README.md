@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-7C3AED?style=for-the-badge&logo=windows" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/Price-Free-22C55E?style=for-the-badge" alt="Free">
   <a href="https://discord.gg/SfpQg5dCC2"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://creators.sa/xmrko"><img src="https://img.shields.io/badge/Support-%E2%9D%A4-EC4899?style=for-the-badge" alt="Support"></a>
 </p>
 
 <p align="center">
@@ -82,6 +83,10 @@
 - البريد: kathiry34@gmail.com
 - لقيت مشكلة أو عندك اقتراح؟ افتح **[Issue](https://github.com/xMrko/Mrko-REC/issues)**.
 
+### ❤️ ادعم البرنامج
+
+Mrko REC مجاني بالكامل وبيظل مجاني. إذا عجبك وتبي تدعمني عشان أكمل أطوّره، تقدر تدعمني من **[صفحتي في كريترز](https://creators.sa/xmrko)** (Apple Pay، مدى، فيزا، ماستركارد، PayPal). أي دعم يفرق معي 🙏
+
 </div>
 
 ---
@@ -150,6 +155,10 @@ You can change them on the **Shortcuts** page.
 - Discord server: **[Join here](https://discord.gg/SfpQg5dCC2)**
 - Email: kathiry34@gmail.com
 - Found a bug or have an idea? Open an **[Issue](https://github.com/xMrko/Mrko-REC/issues)**.
+
+### ❤️ Support Mrko REC
+
+Mrko REC is completely free and will stay free. If you enjoy it and want to support its development, you can tip on **[my Creators page](https://creators.sa/xmrko)** (Apple Pay, Google Pay, Visa, Mastercard, Mada, PayPal). Every bit helps 🙏
 
 ---
 
