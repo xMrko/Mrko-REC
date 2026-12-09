@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="#-العربية">العربية</a> &nbsp;•&nbsp; <a href="#-english">English</a>
+  <a href="#العربية">العربية</a> &nbsp;•&nbsp; <a href="#english">English</a>
 </p>
 
 ---
 
 <div dir="rtl">
 
-## 🇸🇦 العربية
+## العربية
 
 **Mrko REC** برنامج مجاني يسجّل لعبك بالخلفية طول الوقت، ولما يصير شي يستاهل تضغط اختصار واحد وينحفظ لك **آخر 5 دقايق** (أو المدة اللي تختارها) ككليب جاهز. بدون ما يأثر على أداء اللعبة.
 
@@ -86,7 +86,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 **Mrko REC** is a free instant replay recorder for Windows. It keeps recording quietly in the background, and when something great happens you press one shortcut to save the **last 5 minutes** (or any length you choose) as a ready-to-share clip, without hurting your game's performance.
 
