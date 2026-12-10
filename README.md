@@ -26,19 +26,24 @@
   <img src="assets/screenshots/home-ar.png" alt="الرئيسية" width="85%">
 </p>
 
-### ✨ المميزات
+### 🎥 شوف البرنامج في دقيقة
 
-- 🎬 **إعادة فورية**: يحفظ آخر لحظاتك بضغطة زر، من 30 ثانية لين 20 دقيقة.
-- ⚡ **على كرت الشاشة**: التصوير والترميز كامل على الـ GPU (NVIDIA و AMD و Intel)، فما تحس فيه وأنت تلعب.
-- 🎞️ **جودة عالية وحجم صغير**: HEVC و H.264 و AV1، لين 4K وبفريمات مثل شاشتك (60، 120، 144 وأكثر).
-- 🎧 **كل صوت بمسار لحاله**: صوت اللعبة، المايك، الدسكورد، سبوتيفاي... كل واحد بمسار منفصل داخل الكليب، يسهّل عليك المونتاج في Premiere و DaVinci.
-- 🎙️ **فلاتر المايك**: إزالة الضجة والهمهمة، بوابة صوت، وكمبريسر. صوتك يطلع نظيف من أول.
-- 🔴 **تسجيل كامل** و 📸 **صور شاشة** باختصارات.
-- 📁 **ترتيب تلقائي**: كل لعبة لها مجلد باسمها.
-- ✂️ **مكتبة وقص**: تشوف كليباتك، تقصها، وتصغّر حجمها للمشاركة.
-- 🎮 **Discord Rich Presence**: يبين في بروفايلك اللعبة اللي تلعبها مع غلافها، وتقدر تطفيه.
-- 🎨 **8 ثيمات** و 🌐 **عربي وإنجليزي**.
-- 🔄 **تحديثات تلقائية** من هنا، مع التحقق إن الملف سليم.
+<p align="center">
+  <a href="https://youtu.be/x62m8JRDocM"><img src="https://img.youtube.com/vi/x62m8JRDocM/maxresdefault.jpg" alt="Mrko REC 1.1 – Full Tour" width="85%"></a>
+</p>
+
+### ✨ المميزات (بالترتيب زي البرنامج)
+
+- 🏠 **الرئيسية**: الإعادة الفورية تحفظ آخر لحظاتك (من 30 ثانية لين 20 دقيقة)، زر حفظ كبير أو `Alt` + `=` من داخل اللعبة، تسجيل كامل وصور شاشة، وتشوف استهلاك المعالج والكرت على طول.
+- 🎧 **الأصوات والتراكات**: اللعبة والمايك والدسكورد والأغاني كل واحد بتراك لحاله. أي برنامج تقدر تعطيه تراك خاص، تشيله من صوت الجهاز (سبوتيفاي ما يطلع فوق صوت اللعبة)، وتختار وش يدخل بالمكس. جاهز لـ Premiere و DaVinci.
+- 🎙️ **فلاتر المايك**: اسمع صوتك مباشرة، سجّل 5 ثواني واسمعها، إعدادات جاهزة (نظيف، راديو، عزل قوي) أو تحكم كامل.
+- ⚡ **الفيديو والجودة**: كله على كرت الشاشة (NVIDIA و AMD و Intel)، HEVC و H.264 و AV1 لين 4K، وتشوف الحجم بالدقيقة قبل لا تختار.
+- 🎯 **هايلايت تلقائي**: يحفظ كيلاتك لحاله في فالورانت وكاونتر سترايك 2 وليق أوف ليجندز (2K، 3K، ACE)، بدون ما يلمس اللعبة.
+- 📁 **الكليبات**: كل لعبة لها مجلد وتبويب، والكليبات والهايلايت والصور مرتبة.
+- ✂️ **محرر الكليبات**: قص على تايم لاين، فلاتر تشوفها على طول، زوم على أي جزء من الشاشة، طولي 9:16 لتيك توك وشورتس، وحفظ بحجم يناسب الدسكورد.
+- ⌨️ **الاختصارات**: كلها تشتغل داخل أي لعبة وتقدر تغيّرها.
+- 🎨 **عام**: 8 ثيمات، عربي وإنجليزي، يشتغل مع الويندوز، ويبين لعبتك في بروفايل الدسكورد بشعارها.
+- 🔄 **تحديثات من داخل البرنامج** بضغطة وحدة، مع التحقق إن الملف سليم.
 
 ### 📥 التثبيت
 
@@ -73,6 +78,8 @@
 ### 🖼️ صور
 
 <p align="center">
+  <img src="assets/screenshots/audio-ar.png" alt="الأصوات والتراكات" width="49%">
+  <img src="assets/screenshots/editor-ar.png" alt="محرر الكليبات" width="49%">
   <img src="assets/screenshots/video-ar.png" alt="الفيديو والجودة" width="49%">
   <img src="assets/screenshots/mic-ar.png" alt="فلاتر المايك" width="49%">
 </p>
@@ -99,19 +106,24 @@ Mrko REC مجاني بالكامل وبيظل مجاني. إذا عجبك وتب
   <img src="assets/screenshots/home-en.png" alt="Home" width="85%">
 </p>
 
-### ✨ Features
+### 🎥 See it in one minute
 
-- 🎬 **Instant Replay**: save your last moments with one key, from 30 seconds up to 20 minutes.
-- ⚡ **GPU powered**: capture and encoding run entirely on the GPU (NVIDIA, AMD and Intel), so you won't feel it while playing.
-- 🎞️ **High quality, small files**: HEVC, H.264 and AV1, up to 4K and up to your screen's refresh rate (60, 120, 144 fps and more).
-- 🎧 **Every sound on its own track**: game, mic, Discord, Spotify... each one is a separate track inside the clip, ready for Premiere and DaVinci.
-- 🎙️ **Mic filters**: noise and hum removal, noise gate and compressor, so your voice comes out clean.
-- 🔴 **Full recording** and 📸 **screenshots** with shortcuts.
-- 📁 **Auto-organised**: every game gets its own folder.
-- ✂️ **Library and trimming**: browse, trim and compress your clips for sharing.
-- 🎮 **Discord Rich Presence**: shows the game you're playing with its cover art (can be turned off).
-- 🎨 **8 themes** and 🌐 **Arabic & English**.
-- 🔄 **Automatic updates** from this page, with file integrity checks.
+<p align="center">
+  <a href="https://youtu.be/x62m8JRDocM"><img src="https://img.youtube.com/vi/x62m8JRDocM/maxresdefault.jpg" alt="Mrko REC 1.1 – Full Tour" width="85%"></a>
+</p>
+
+### ✨ Features (in the app's order)
+
+- 🏠 **Home**: Instant Replay keeps your last moments (30 seconds up to 20 minutes), one big Save button or `Alt` + `=` from inside any game, full recording and screenshots, and live CPU/GPU load.
+- 🎧 **Audio & tracks**: game, mic, Discord and music each on their own track. Give any app its own track, remove it from system audio (Spotify won't play over your game), and choose what goes into the Mix. Ready for Premiere and DaVinci.
+- 🎙️ **Mic filters**: hear yourself live, record 5 seconds and listen back, presets (Clean, Radio, Strong isolation) or full control.
+- ⚡ **Video & quality**: all on the GPU (NVIDIA, AMD and Intel), HEVC, H.264 and AV1 up to 4K, with the size per minute shown before you pick.
+- 🎯 **Auto highlights**: saves your kills by itself in VALORANT, Counter-Strike 2 and League of Legends (2K, 3K, ACE), without touching the game.
+- 📁 **Clips**: every game gets its own folder and tab; clips, highlights and screenshots sorted for you.
+- ✂️ **Clip editor**: cut on a real timeline, live filters, zoom into any part of the screen, vertical 9:16 for TikTok and Shorts, and save at a size that fits Discord.
+- ⌨️ **Shortcuts**: work inside any game, and you can change them.
+- 🎨 **General**: 8 themes, Arabic and English, starts with Windows, and shows your game with its logo on your Discord profile.
+- 🔄 **In-app updates** with one click, with file integrity checks.
 
 ### 📥 Install
 
@@ -146,6 +158,8 @@ You can change them on the **Shortcuts** page.
 ### 🖼️ Screenshots
 
 <p align="center">
+  <img src="assets/screenshots/audio-en.png" alt="Audio & Tracks" width="49%">
+  <img src="assets/screenshots/editor-en.png" alt="Clip editor" width="49%">
   <img src="assets/screenshots/video-en.png" alt="Video & Quality" width="49%">
   <img src="assets/screenshots/mic-en.png" alt="Mic Filters" width="49%">
 </p>
