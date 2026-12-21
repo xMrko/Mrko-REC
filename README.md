@@ -39,9 +39,20 @@
 - 🎙️ **فلاتر المايك**: اسمع صوتك مباشرة، سجّل 5 ثواني واسمعها، إعدادات جاهزة (نظيف، راديو، عزل قوي) أو تحكم كامل.
 - ⚡ **الفيديو والجودة**: كله على كرت الشاشة (NVIDIA و AMD و Intel)، HEVC و H.264 و AV1 لين 4K، وتشوف الحجم بالدقيقة قبل لا تختار.
 - 🎯 **هايلايت تلقائي**: يحفظ كيلاتك لحاله في فالورانت وكاونتر سترايك 2 وليق أوف ليجندز (2K، 3K، ACE)، بدون ما يلمس اللعبة.
-- 📁 **الكليبات**: كل لعبة لها مجلد وتبويب، والكليبات والهايلايت والصور مرتبة.
-- ✂️ **محرر الكليبات**: قص على تايم لاين، فلاتر تشوفها على طول، زوم على أي جزء من الشاشة، طولي 9:16 لتيك توك وشورتس، وحفظ بحجم يناسب الدسكورد.
+- 🕹️ **لوحة داخل اللعبة**: `Alt` + `Z` تفتح لوحة تحفظ وتصوّر وتسجّل وتكتم المايك منها، بدون ما تحقن شي باللعبة وما تطلع في الكليبات.
+- 📁 **مكتبة الكليبات**: كل لعبة لها مجلد، والكليبات والهايلايت والصور مرتبة، مع المفضلة والبحث ومشاركة بضغطة لدسكورد وواتساب وتيك توك.
+- ✂️ **محرر الكليبات (صار محرر كامل في 1.3)**:
+  - تايم لاين بمسارات: الفيديو وكل صوت بمساره، تقصّ وتكتم وتحذف أي جزء، وتسحب الأغاني والكتابة والإيموجي.
+  - **سلو موشن وتسريع** لأي جزء (من ¼x لين 2x)، **زوم على اللحظة**، و**تجميد الصورة** وتحط عليها كتابة.
+  - **انتقال ناعم** بين القصّات: تلاشي أو فلاش أبيض.
+  - أغاني من جهازك و**مؤثرات صوتية** جاهزة (هيت ماركر، بووم، ووش، بوق…)، والأغنية **توطى لحالها لما تتكلم** بالمايك.
+  - كتابة أكثر من وحدة، كل وحدة بخطها وحجمها وشكلها ووقتها، ودليل **المنطقة الآمنة** لتيك توك عشان ما يغطيها شي.
+  - أشكال 16:9 و9:16 و1:1 بخلفية مضبّبة أو تعبئة، وكامك فوق المقطع.
+  - فلاتر مرتبة وتشوفها على طول: وضوح HD، ألترا، حيوي، HDR، سينمائي، تنافسي، ريترو، أبيض وأسود، وتقدر تحط فلتر لجزء بس.
+  - **احفظ لمنصتك** (اختياري): تيك توك، ريلز، شورتس، دسكورد، يوتيوب، X، وزر **"يشتغل صح على الجوال"** (60 فريم وH.264) عشان المقطع ما يطلع سلوموشن بالجوال.
+- 🎮 **اليد**: احفظ وصوّر بأزرار اليد، وتقدر تستخدم البرنامج كله باليد.
 - ⌨️ **الاختصارات**: كلها تشتغل داخل أي لعبة وتقدر تغيّرها.
+- 🔎 **بحث**: دوّر على أي إعداد من فوق (أو `Ctrl` + `F`) ويوديك له على طول، وبحث باسم اللعبة في بروفايلات الألعاب.
 - 🎨 **عام**: 8 ثيمات، عربي وإنجليزي، يشتغل مع الويندوز، ويبين لعبتك في بروفايل الدسكورد بشعارها.
 - 🔄 **تحديثات من داخل البرنامج** بضغطة وحدة، مع التحقق إن الملف سليم.
 
@@ -119,9 +130,20 @@ Mrko REC مجاني بالكامل وبيظل مجاني. إذا عجبك وتب
 - 🎙️ **Mic filters**: hear yourself live, record 5 seconds and listen back, presets (Clean, Radio, Strong isolation) or full control.
 - ⚡ **Video & quality**: all on the GPU (NVIDIA, AMD and Intel), HEVC, H.264 and AV1 up to 4K, with the size per minute shown before you pick.
 - 🎯 **Auto highlights**: saves your kills by itself in VALORANT, Counter-Strike 2 and League of Legends (2K, 3K, ACE), without touching the game.
-- 📁 **Clips**: every game gets its own folder and tab; clips, highlights and screenshots sorted for you.
-- ✂️ **Clip editor**: cut on a real timeline, live filters, zoom into any part of the screen, vertical 9:16 for TikTok and Shorts, and save at a size that fits Discord.
+- 🕹️ **In-game panel**: `Alt` + `Z` opens a panel to save, screenshot, record or mute your mic. Nothing is injected into the game, and it never shows in your clips.
+- 📁 **Clip library**: every game gets its own folder; clips, highlights and screenshots sorted, with favorites, search and one-click sharing to Discord, WhatsApp and TikTok.
+- ✂️ **Clip editor (a full editor since 1.3)**:
+  - Multi-track timeline: video and every sound on its own lane. Cut, mute or delete any part, and drag songs, text and emojis.
+  - **Slow motion and speed-up** for any part (¼x to 2x), **zoom on the moment**, and **freeze frame** with text on it.
+  - **Smooth transitions** between cuts: fade or white flash.
+  - Your own music plus built-in **sound effects** (hit marker, boom, whoosh, air horn…), and songs **duck automatically while you talk** on the mic.
+  - Several texts, each with its own font, size, style and timing, plus a TikTok **safe-zone** guide so nothing covers them.
+  - 16:9, 9:16 and 1:1 with a blurred background or fill, and your cam over the clip.
+  - Clean live filters: HD Clarity, Ultra, Vivid, HDR, Cinematic, Competitive, Retro, Black & White, on the whole clip or just one part.
+  - **Save for your platform** (optional): TikTok, Reels, Shorts, Discord, YouTube, X, plus a **"plays right on phones"** switch (60 fps H.264) so clips never play in slow motion on a phone.
+- 🎮 **Controller**: save and screenshot with pad buttons, and drive the whole app with it.
 - ⌨️ **Shortcuts**: work inside any game, and you can change them.
+- 🔎 **Search**: find any setting from the top bar (or `Ctrl` + `F`) and jump straight to it, plus search by game name in Game profiles.
 - 🎨 **General**: 8 themes, Arabic and English, starts with Windows, and shows your game with its logo on your Discord profile.
 - 🔄 **In-app updates** with one click, with file integrity checks.
 
