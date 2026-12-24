@@ -27,8 +27,6 @@
 
 **[⬇ حمّل آخر إصدار](https://github.com/xMrko/Mrko-REC/releases/latest)** &nbsp;أو&nbsp; **[من متجر مايكروسوفت](https://apps.microsoft.com/detail/9NZL7MX20D9B)**
 
-<sub>الصور من إصدار 1.4، ينزل قريب.</sub>
-
 ### عدّل بدون ما تفتح برنامج ثاني
 
 تايم لاين حقيقي، وكل صوت بمساره.
@@ -88,7 +86,7 @@
   <img src="assets/1.4/themes-ar.png" alt="الثيمات" width="49%">
 </p>
 
-### الجديد في 1.4 (قريبًا)
+### الجديد في 1.4
 
 - شكل جديد كامل بالأسود والذهبي، وشعار جديد.
 - المحرر صار أخف بكثير على الجهاز، خصوصًا مع الفلاتر، وحفظ المقاطع الطولية أسرع.
@@ -147,8 +145,6 @@ A free Windows app that always keeps the last few minutes of your game. Press on
 <p align="center"><img src="assets/1.4/home-en.png" alt="Home" width="100%"></p>
 
 **[⬇ Download the latest version](https://github.com/xMrko/Mrko-REC/releases/latest)** &nbsp;or&nbsp; **[get it from the Microsoft Store](https://apps.microsoft.com/detail/9NZL7MX20D9B)**
-
-<sub>Pictures show version 1.4, coming soon.</sub>
 
 ### Edit without opening another app
 
@@ -209,7 +205,7 @@ Each game gets its own folder, with search and favorites. Watch in the app, copy
   <img src="assets/1.4/themes-en.png" alt="Themes" width="49%">
 </p>
 
-### New in 1.4 (coming soon)
+### New in 1.4
 
 - A completely new black and gold look, with a new logo.
 - A much lighter editor, especially with filters on, and faster saving for vertical clips.
