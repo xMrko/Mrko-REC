@@ -1,17 +1,16 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Mrko REC" width="100%">
+  <img src="assets/1.4/banner.png" alt="Mrko REC" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/xMrko/Mrko-REC/releases/latest"><img src="https://img.shields.io/github/v/release/xMrko/Mrko-REC?style=for-the-badge&color=FF2D55&label=Download" alt="Download"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-7C3AED?style=for-the-badge&logo=windows" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/Price-Free-22C55E?style=for-the-badge" alt="Free">
-  <a href="https://discord.gg/SfpQg5dCC2"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://creators.sa/xmrko"><img src="https://img.shields.io/badge/Support-%E2%9D%A4-EC4899?style=for-the-badge" alt="Support"></a>
+  <a href="https://github.com/xMrko/Mrko-REC/releases/latest"><img src="https://img.shields.io/github/v/release/xMrko/Mrko-REC?style=for-the-badge&color=DFC08A&labelColor=0C0C0D&label=Download" alt="Download"></a>
+  <a href="https://apps.microsoft.com/detail/9NZL7MX20D9B"><img src="https://img.shields.io/badge/Microsoft%20Store-Get%20it-DFC08A?style=for-the-badge&labelColor=0C0C0D" alt="Microsoft Store"></a>
+  <a href="https://discord.gg/SfpQg5dCC2"><img src="https://img.shields.io/badge/Discord-Join-DFC08A?style=for-the-badge&labelColor=0C0C0D&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://creators.sa/xmrko"><img src="https://img.shields.io/badge/Support-%E2%99%A5-DFC08A?style=for-the-badge&labelColor=0C0C0D" alt="Support"></a>
 </p>
 
 <p align="center">
-  <a href="#العربية">العربية</a> &nbsp;•&nbsp; <a href="#english">English</a>
+  <a href="#العربية"><b>العربية</b></a> &nbsp;•&nbsp; <a href="#english"><b>English</b></a>
 </p>
 
 ---
@@ -20,90 +19,120 @@
 
 ## العربية
 
-**Mrko REC** برنامج مجاني يسجّل لعبك بالخلفية طول الوقت، ولما يصير شي يستاهل تضغط اختصار واحد وينحفظ لك **آخر 5 دقايق** (أو المدة اللي تختارها) ككليب جاهز. بدون ما يأثر على أداء اللعبة.
+**صارت اللقطة وما كنت تسجّل؟ عادي، Mrko REC كان يسجّل.**
+
+برنامج مجاني للويندوز يحتفظ بآخر دقايق من لعبك طول الوقت. تضغط زر واحد وتصير كليب جاهز تعدّله وترسله. بدون إعلانات، بدون حساب، وكليباتك ما تطلع من جهازك.
+
+<p align="center"><img src="assets/1.4/home-ar.png" alt="الرئيسية" width="100%"></p>
+
+**[⬇ حمّل آخر إصدار](https://github.com/xMrko/Mrko-REC/releases/latest)** &nbsp;أو&nbsp; **[من متجر مايكروسوفت](https://apps.microsoft.com/detail/9NZL7MX20D9B)**
+
+<sub>الصور من إصدار 1.4، ينزل قريب.</sub>
+
+### عدّل بدون ما تفتح برنامج ثاني
+
+تايم لاين حقيقي، وكل صوت بمساره.
+
+- **اللحظة:** سلو موشن لين ربع السرعة، تسريع، زوم، وتجميد الصورة.
+- **القصّات:** انتقالات مثل سموث كت وزوم وسحبة وتلاشي وفلاش.
+- **اللمسات:** كتابة وإيموجي ومؤثرات صوتية وأغانيك، والأغنية توطى لحالها لما تتكلم.
+- **الشكل:** فلاتر تشوفها على طول مثل سينمائي وألترا وHDR، على المقطع كله أو جزء منه.
+
+<p align="center"><img src="assets/1.4/editor-ar.png" alt="عدّل بدون ما تفتح برنامج ثاني" width="100%"></p>
+
+### جاهز لتيك توك وريلز وشورتس
+
+حوّل المقطع طولي أو مربع بضغطة، بخلفية مضبّبة أو تعبئة الشاشة. وفيه دليل يوريك وين تحط الكتابة عشان ما تغطيها أزرار تيك توك، وحفظ مضبوط لكل منصة يشتغل صح على الجوال.
+
+<p align="center"><img src="assets/1.4/tall-ar.png" alt="جاهز لتيك توك وريلز وشورتس" width="100%"></p>
+
+### كل لقطاتك في مكان واحد
+
+كل لعبة بمجلدها، مع بحث ومفضلة. شغّل المقطع من البرنامج، انسخه للدسكورد، أرسله لجوالك بكود QR، أو شغّله على التلفزيون.
+
+<p align="center"><img src="assets/1.4/clips-ar.png" alt="كل لقطاتك في مكان واحد" width="100%"></p>
+
+### وأنت تلعب
+
+- **لوحة داخل اللعبة:** <kbd dir="ltr">Alt + Z</kbd> تحفظ وتسجّل وتصوّر وتكتم المايك، وما تطلع في كليباتك.
+- **هايلايت تلقائي:** يحفظ لقطاتك لحاله في VALORANT وCounter-Strike 2 وLeague of Legends وRocket League وDota 2.
+- **الحفظ بالصوت:** قل "احفظ" وينحفظ الكليب. الصوت يتحلل على جهازك وما يطلع للنت.
+- **يد التحكم:** احفظ وصوّر بأزرار اليد.
+- **ملخص الجلسة:** تقفل اللعبة وتشوف كل اللي حفظته.
 
 <p align="center">
-  <img src="assets/screenshots/home-ar.png" alt="الرئيسية" width="85%">
+  <img src="assets/1.4/panel-ar.png" alt="لوحة داخل اللعبة" width="49%">
+  <img src="assets/1.4/hl-ar.png" alt="الهايلايت التلقائي" width="49%">
 </p>
-
-### 🎥 شوف البرنامج في دقيقة
 
 <p align="center">
-  <a href="https://youtu.be/x62m8JRDocM"><img src="https://img.youtube.com/vi/x62m8JRDocM/maxresdefault.jpg" alt="Mrko REC 1.1 – Full Tour" width="85%"></a>
+  <img src="assets/1.4/session-ar.png" alt="ملخص الجلسة" width="49%">
+  <img src="assets/1.4/profiles-ar.png" alt="بروفايلات الألعاب" width="49%">
 </p>
 
-### ✨ المميزات (بالترتيب زي البرنامج)
+### الصوت والجودة
 
-- 🏠 **الرئيسية**: الإعادة الفورية تحفظ آخر لحظاتك (من 30 ثانية لين 20 دقيقة)، زر حفظ كبير أو `Alt` + `=` من داخل اللعبة، تسجيل كامل وصور شاشة، وتشوف استهلاك المعالج والكرت على طول.
-- 🎧 **الأصوات والتراكات**: اللعبة والمايك والدسكورد والأغاني كل واحد بتراك لحاله. أي برنامج تقدر تعطيه تراك خاص، تشيله من صوت الجهاز (سبوتيفاي ما يطلع فوق صوت اللعبة)، وتختار وش يدخل بالمكس. جاهز لـ Premiere و DaVinci.
-- 🎙️ **فلاتر المايك**: اسمع صوتك مباشرة، سجّل 5 ثواني واسمعها، إعدادات جاهزة (نظيف، راديو، عزل قوي) أو تحكم كامل.
-- ⚡ **الفيديو والجودة**: كله على كرت الشاشة (NVIDIA و AMD و Intel)، HEVC و H.264 و AV1 لين 4K، وتشوف الحجم بالدقيقة قبل لا تختار.
-- 🎯 **هايلايت تلقائي**: يحفظ كيلاتك لحاله في فالورانت وكاونتر سترايك 2 وليق أوف ليجندز (2K، 3K، ACE)، بدون ما يلمس اللعبة.
-- 🕹️ **لوحة داخل اللعبة**: `Alt` + `Z` تفتح لوحة تحفظ وتصوّر وتسجّل وتكتم المايك منها، بدون ما تحقن شي باللعبة وما تطلع في الكليبات.
-- 📁 **مكتبة الكليبات**: كل لعبة لها مجلد، والكليبات والهايلايت والصور مرتبة، مع المفضلة والبحث ومشاركة بضغطة لدسكورد وواتساب وتيك توك.
-- ✂️ **محرر الكليبات (صار محرر كامل في 1.3)**:
-  - تايم لاين بمسارات: الفيديو وكل صوت بمساره، تقصّ وتكتم وتحذف أي جزء، وتسحب الأغاني والكتابة والإيموجي.
-  - **سلو موشن وتسريع** لأي جزء (من ¼x لين 2x)، **زوم على اللحظة**، و**تجميد الصورة** وتحط عليها كتابة.
-  - **انتقال ناعم** بين القصّات: تلاشي أو فلاش أبيض.
-  - أغاني من جهازك و**مؤثرات صوتية** جاهزة (هيت ماركر، بووم، ووش، بوق…)، والأغنية **توطى لحالها لما تتكلم** بالمايك.
-  - كتابة أكثر من وحدة، كل وحدة بخطها وحجمها وشكلها ووقتها، ودليل **المنطقة الآمنة** لتيك توك عشان ما يغطيها شي.
-  - أشكال 16:9 و9:16 و1:1 بخلفية مضبّبة أو تعبئة، وكامك فوق المقطع.
-  - فلاتر مرتبة وتشوفها على طول: وضوح HD، ألترا، حيوي، HDR، سينمائي، تنافسي، ريترو، أبيض وأسود، وتقدر تحط فلتر لجزء بس.
-  - **احفظ لمنصتك** (اختياري): تيك توك، ريلز، شورتس، دسكورد، يوتيوب، X، وزر **"يشتغل صح على الجوال"** (60 فريم وH.264) عشان المقطع ما يطلع سلوموشن بالجوال.
-- 🎮 **اليد**: احفظ وصوّر بأزرار اليد، وتقدر تستخدم البرنامج كله باليد.
-- ⌨️ **الاختصارات**: كلها تشتغل داخل أي لعبة وتقدر تغيّرها.
-- 🔎 **بحث**: دوّر على أي إعداد من فوق (أو `Ctrl` + `F`) ويوديك له على طول، وبحث باسم اللعبة في بروفايلات الألعاب.
-- 🎨 **عام**: 8 ثيمات، عربي وإنجليزي، يشتغل مع الويندوز، ويبين لعبتك في بروفايل الدسكورد بشعارها.
-- 🔄 **تحديثات من داخل البرنامج** بضغطة وحدة، مع التحقق إن الملف سليم.
+- **كل صوت بمسار لحاله:** اللعبة والمايك والدسكورد والأغاني، جاهزة لبريمير ودافنشي.
+- **مايك نظيف:** عزل قوي يشيل الكيبورد والمراوح، وتسمع نفسك مباشرة قبل اللعب.
+- **على كرت الشاشة:** NVIDIA وAMD وIntel، بترميز H.264 وHEVC وAV1، لين 4K و120 فريم.
+- **HDR والدقة الممددة:** ألوانك تطلع صح وصورتك ما تنضغط.
+- **لكل لعبة إعداداتها:** جودة وفريمات ومدة حفظ تتبدل لحالها.
 
-### 📥 التثبيت
+<p align="center">
+  <img src="assets/1.4/audio-ar.png" alt="الأصوات والمسارات" width="49%">
+  <img src="assets/1.4/mic-ar.png" alt="فلاتر المايك" width="49%">
+</p>
 
-1. حمّل آخر نسخة من **[صفحة الإصدارات](https://github.com/xMrko/Mrko-REC/releases/latest)**: الملف `Mrko-REC-x.x.x-Setup.exe`.
-2. شغّل الملف وكمّل خطوات التثبيت. ما يحتاج صلاحيات أدمن.
-3. أول ما يفتح البرنامج يجهّز لك كل شي حسب جهازك في أقل من دقيقة.
+<p align="center">
+  <img src="assets/1.4/video-ar.png" alt="الفيديو والجودة" width="49%">
+  <img src="assets/1.4/themes-ar.png" alt="الثيمات" width="49%">
+</p>
 
-### ⚠️ إذا طلع لك تحذير ويندوز الأزرق
+### الجديد في 1.4 (قريبًا)
 
-البرنامج جديد ومو موقّع بشهادة مدفوعة، فويندوز ممكن يطلع رسالة **"Windows protected your PC"**. هذا طبيعي مع أي برنامج مجاني جديد:
+- شكل جديد كامل بالأسود والذهبي، وشعار جديد.
+- المحرر صار أخف بكثير على الجهاز، خصوصًا مع الفلاتر، وحفظ المقاطع الطولية أسرع.
+- انتقالات جديدة تشتغل من أول مرة.
+- ملخص بعد كل جلسة لعب، وعلامة على اللحظة أثناء التسجيل (<kbd dir="ltr">Alt + F7</kbd>).
+- شغّل مقاطعك على التلفزيون.
+- ثيمات أكثر، وتقدر تسوي ثيمك بألوانك.
 
-1. اضغط **More info** (معلومات إضافية).
-2. اضغط **Run anyway** (تشغيل على أي حال).
+### التثبيت
 
-البرنامج ما يرسل كليباتك ولا أي معلومات عنك. الشي الوحيد اللي يتصل فيه بالإنترنت هو فحص التحديثات، وصور الألعاب للدسكورد، وتقدر تطفيهم من الإعدادات.
+1. حمّل ملف التثبيت (Setup) من **[صفحة الإصدارات](https://github.com/xMrko/Mrko-REC/releases/latest)**، أو ثبّته من **[متجر مايكروسوفت](https://apps.microsoft.com/detail/9NZL7MX20D9B)**.
+2. شغّله وكمّل الخطوات. ما يحتاج صلاحيات أدمن.
+3. افتح لعبتك والعب. وقت اللقطة اضغط <kbd dir="ltr">Alt + =</kbd>.
 
-### ⌨️ الاختصارات الافتراضية
+> **طلعت لك رسالة "Windows protected your PC"؟**
+> تطلع لأن النسخة اللي من هنا مو موقّعة بشهادة مدفوعة. اضغط **More info** ثم **Run anyway**. نسخة المتجر ما تطلع معها هالرسالة.
 
-| الأمر | الاختصار |
+### الاختصارات
+
+| وش يسوي | الاختصار |
 |---|---|
-| حفظ آخر 5 دقايق | `Alt` + `=` |
-| تسجيل كامل (تشغيل / إيقاف) | `Alt` + `F9` |
-| صورة للشاشة | `Alt` + `\` |
+| احفظ آخر الدقايق | <kbd dir="ltr">Alt + =</kbd> |
+| ابدأ أو أوقف تسجيل كامل | <kbd dir="ltr">Alt + F9</kbd> |
+| صورة للشاشة | <kbd dir="ltr">Alt + \</kbd> |
+| علامة على اللحظة | <kbd dir="ltr">Alt + F7</kbd> |
+| لوحة داخل اللعبة | <kbd dir="ltr">Alt + Z</kbd> |
 
-تقدر تغيّرها من صفحة **الاختصارات**.
+كلها تتغير من صفحة **الاختصارات**.
 
-### 💻 المتطلبات
+### أسئلة تتكرر
 
-- ويندوز 10 (إصدار 2004 أو أحدث) أو ويندوز 11، نسخة 64-بت.
-- يُفضّل كرت شاشة NVIDIA أو AMD أو Intel يدعم الترميز. لو ما فيه، البرنامج يستخدم المعالج تلقائياً.
+**يأثر على الفريمات؟** التسجيل على مرمّز كرت الشاشة، وتأثيره على اللعبة بسيط.
 
-### 🖼️ صور
+**آمن مع أنظمة الحماية؟** ما يحقن شي داخل اللعبة ولا يقرأ ذاكرتها. يصوّر الشاشة، والهايلايت يعتمد على الشاشة أو الواجهات الرسمية للألعاب.
 
-<p align="center">
-  <img src="assets/screenshots/audio-ar.png" alt="الأصوات والتراكات" width="49%">
-  <img src="assets/screenshots/editor-ar.png" alt="محرر الكليبات" width="49%">
-  <img src="assets/screenshots/video-ar.png" alt="الفيديو والجودة" width="49%">
-  <img src="assets/screenshots/mic-ar.png" alt="فلاتر المايك" width="49%">
-</p>
+**وين تروح كليباتي؟** لمجلد بجهازك تختاره أنت. ما يتصل بالنت إلا لأشياء مثل التحديثات وصور الألعاب وبطاقة الدسكورد، أو لما تشارك أنت.
 
-### 💬 الدعم والتواصل
+**وش يحتاج؟** ويندوز 10 (2004 أو أحدث) أو 11، نسخة 64-بت. يفضّل كرت NVIDIA أو AMD أو Intel، وبدونه يشتغل على المعالج.
 
-- سيرفر الدسكورد: **[انضم من هنا](https://discord.gg/SfpQg5dCC2)**
-- البريد: kathiry34@gmail.com
-- لقيت مشكلة أو عندك اقتراح؟ افتح **[Issue](https://github.com/xMrko/Mrko-REC/issues)**.
+### تواصل وادعم
 
-### ❤️ ادعم البرنامج
+**[سيرفر الدسكورد](https://discord.gg/SfpQg5dCC2)** &nbsp;•&nbsp; **[بلّغ عن مشكلة](https://github.com/xMrko/Mrko-REC/issues)** &nbsp;•&nbsp; kathiry34@gmail.com
 
-Mrko REC مجاني بالكامل وبيظل مجاني. إذا عجبك وتبي تدعمني عشان أكمل أطوّره، تقدر تدعمني من **[صفحتي في كريترز](https://creators.sa/xmrko)** (Apple Pay، مدى، فيزا، ماستركارد، PayPal). أي دعم يفرق معي 🙏
+البرنامج مجاني وبيبقى مجاني. إذا عجبك، تقدر **[تدعمني من هنا](https://creators.sa/xmrko)**.
 
 </div>
 
@@ -111,94 +140,124 @@ Mrko REC مجاني بالكامل وبيظل مجاني. إذا عجبك وتب
 
 ## English
 
-**Mrko REC** is a free instant replay recorder for Windows. It keeps recording quietly in the background, and when something great happens you press one shortcut to save the **last 5 minutes** (or any length you choose) as a ready-to-share clip, without hurting your game's performance.
+**Something great just happened and you weren't recording? Mrko REC was.**
+
+A free Windows app that always keeps the last few minutes of your game. Press one key and they become a clip, ready to edit and share. No ads, no account, and your clips stay on your PC.
+
+<p align="center"><img src="assets/1.4/home-en.png" alt="Home" width="100%"></p>
+
+**[⬇ Download the latest version](https://github.com/xMrko/Mrko-REC/releases/latest)** &nbsp;or&nbsp; **[get it from the Microsoft Store](https://apps.microsoft.com/detail/9NZL7MX20D9B)**
+
+<sub>Pictures show version 1.4, coming soon.</sub>
+
+### Edit without opening another app
+
+A real timeline, with every sound on its own lane.
+
+- **The moment:** slow motion down to quarter speed, speed-up, zoom and freeze frame.
+- **The cuts:** transitions such as smooth cut, zoom, whip, dissolve and flash.
+- **The extras:** text, emoji, sound effects and your own music, which gets quieter by itself while you talk.
+- **The look:** live filters such as Cinematic, Ultra and HDR, on the whole clip or just one part.
+
+<p align="center"><img src="assets/1.4/editor-en.png" alt="Edit without opening another app" width="100%"></p>
+
+### Ready for TikTok, Reels and Shorts
+
+Go vertical or square in one click, with a blurred background or a full screen crop. A guide keeps your text clear of the TikTok buttons, and each platform has a save preset that plays right on phones.
+
+<p align="center"><img src="assets/1.4/tall-en.png" alt="Ready for TikTok, Reels and Shorts" width="100%"></p>
+
+### Every clip in one place
+
+Each game gets its own folder, with search and favorites. Watch in the app, copy for Discord, send to your phone with a QR code, or play it on your TV.
+
+<p align="center"><img src="assets/1.4/clips-en.png" alt="Every clip in one place" width="100%"></p>
+
+### While you play
+
+- **In-game panel:** `Alt` + `Z` to save, record, take a screenshot or mute your mic. It never shows in your clips.
+- **Auto highlights:** saves your best moments by itself in VALORANT, Counter-Strike 2, League of Legends, Rocket League and Dota 2.
+- **Voice save:** say "clip that". Your voice is processed on your PC and never goes online.
+- **Controller:** save and take screenshots with your pad.
+- **Session summary:** close the game and see everything you saved.
 
 <p align="center">
-  <img src="assets/screenshots/home-en.png" alt="Home" width="85%">
+  <img src="assets/1.4/panel-en.png" alt="In-game panel" width="49%">
+  <img src="assets/1.4/hl-en.png" alt="Auto highlights" width="49%">
 </p>
-
-### 🎥 See it in one minute
 
 <p align="center">
-  <a href="https://youtu.be/x62m8JRDocM"><img src="https://img.youtube.com/vi/x62m8JRDocM/maxresdefault.jpg" alt="Mrko REC 1.1 – Full Tour" width="85%"></a>
+  <img src="assets/1.4/session-en.png" alt="Session summary" width="49%">
+  <img src="assets/1.4/profiles-en.png" alt="Game profiles" width="49%">
 </p>
 
-### ✨ Features (in the app's order)
+### Sound and quality
 
-- 🏠 **Home**: Instant Replay keeps your last moments (30 seconds up to 20 minutes), one big Save button or `Alt` + `=` from inside any game, full recording and screenshots, and live CPU/GPU load.
-- 🎧 **Audio & tracks**: game, mic, Discord and music each on their own track. Give any app its own track, remove it from system audio (Spotify won't play over your game), and choose what goes into the Mix. Ready for Premiere and DaVinci.
-- 🎙️ **Mic filters**: hear yourself live, record 5 seconds and listen back, presets (Clean, Radio, Strong isolation) or full control.
-- ⚡ **Video & quality**: all on the GPU (NVIDIA, AMD and Intel), HEVC, H.264 and AV1 up to 4K, with the size per minute shown before you pick.
-- 🎯 **Auto highlights**: saves your kills by itself in VALORANT, Counter-Strike 2 and League of Legends (2K, 3K, ACE), without touching the game.
-- 🕹️ **In-game panel**: `Alt` + `Z` opens a panel to save, screenshot, record or mute your mic. Nothing is injected into the game, and it never shows in your clips.
-- 📁 **Clip library**: every game gets its own folder; clips, highlights and screenshots sorted, with favorites, search and one-click sharing to Discord, WhatsApp and TikTok.
-- ✂️ **Clip editor (a full editor since 1.3)**:
-  - Multi-track timeline: video and every sound on its own lane. Cut, mute or delete any part, and drag songs, text and emojis.
-  - **Slow motion and speed-up** for any part (¼x to 2x), **zoom on the moment**, and **freeze frame** with text on it.
-  - **Smooth transitions** between cuts: fade or white flash.
-  - Your own music plus built-in **sound effects** (hit marker, boom, whoosh, air horn…), and songs **duck automatically while you talk** on the mic.
-  - Several texts, each with its own font, size, style and timing, plus a TikTok **safe-zone** guide so nothing covers them.
-  - 16:9, 9:16 and 1:1 with a blurred background or fill, and your cam over the clip.
-  - Clean live filters: HD Clarity, Ultra, Vivid, HDR, Cinematic, Competitive, Retro, Black & White, on the whole clip or just one part.
-  - **Save for your platform** (optional): TikTok, Reels, Shorts, Discord, YouTube, X, plus a **"plays right on phones"** switch (60 fps H.264) so clips never play in slow motion on a phone.
-- 🎮 **Controller**: save and screenshot with pad buttons, and drive the whole app with it.
-- ⌨️ **Shortcuts**: work inside any game, and you can change them.
-- 🔎 **Search**: find any setting from the top bar (or `Ctrl` + `F`) and jump straight to it, plus search by game name in Game profiles.
-- 🎨 **General**: 8 themes, Arabic and English, starts with Windows, and shows your game with its logo on your Discord profile.
-- 🔄 **In-app updates** with one click, with file integrity checks.
+- **Every sound on its own track:** game, mic, Discord and music, ready for Premiere Pro and DaVinci Resolve.
+- **A clean mic:** strong isolation removes keyboard and fan noise, and you can hear yourself live before you play.
+- **On your graphics card:** NVIDIA, AMD and Intel, with H.264, HEVC and AV1, up to 4K and 120 FPS.
+- **HDR and stretched resolutions:** colors come out right and the picture isn't squeezed.
+- **Settings per game:** quality, frame rate and replay length switch by themselves.
 
-### 📥 Install
+<p align="center">
+  <img src="assets/1.4/audio-en.png" alt="Audio and tracks" width="49%">
+  <img src="assets/1.4/mic-en.png" alt="Mic filters" width="49%">
+</p>
 
-1. Download the latest `Mrko-REC-x.x.x-Setup.exe` from the **[Releases page](https://github.com/xMrko/Mrko-REC/releases/latest)**.
+<p align="center">
+  <img src="assets/1.4/video-en.png" alt="Video and quality" width="49%">
+  <img src="assets/1.4/themes-en.png" alt="Themes" width="49%">
+</p>
+
+### New in 1.4 (coming soon)
+
+- A completely new black and gold look, with a new logo.
+- A much lighter editor, especially with filters on, and faster saving for vertical clips.
+- New transitions that play right the first time.
+- A summary after every play session, and a key that marks the moment while recording (`Alt` + `F7`).
+- Play your clips on your TV.
+- More themes, or make your own with your colors.
+
+### Install
+
+1. Download the Setup file from the **[Releases page](https://github.com/xMrko/Mrko-REC/releases/latest)**, or install it from the **[Microsoft Store](https://apps.microsoft.com/detail/9NZL7MX20D9B)**.
 2. Run it and follow the steps. No admin rights needed.
-3. On first launch, Mrko REC sets everything up for your PC in under a minute.
+3. Open your game and play. When it happens, press `Alt` + `=`.
 
-### ⚠️ "Windows protected your PC"
+> **Seeing "Windows protected your PC"?**
+> It appears because the download here isn't signed with a paid certificate. Click **More info**, then **Run anyway**. The Store version doesn't show this message.
 
-Mrko REC is new and isn't signed with a paid certificate, so Windows SmartScreen may show a blue warning. This is normal for new free apps:
+### Shortcuts
 
-1. Click **More info**.
-2. Click **Run anyway**.
-
-Mrko REC never uploads your clips or any data about you. The only things that go online are the update check and game artwork for Discord, and both can be turned off in Settings.
-
-### ⌨️ Default shortcuts
-
-| Action | Shortcut |
+| What it does | Shortcut |
 |---|---|
-| Save the last 5 minutes | `Alt` + `=` |
-| Full recording (start / stop) | `Alt` + `F9` |
+| Save the last minutes | `Alt` + `=` |
+| Start or stop a full recording | `Alt` + `F9` |
 | Screenshot | `Alt` + `\` |
+| Mark the moment | `Alt` + `F7` |
+| In-game panel | `Alt` + `Z` |
 
-You can change them on the **Shortcuts** page.
+You can change them all on the **Shortcuts** page.
 
-### 💻 Requirements
+### Common questions
 
-- Windows 10 (version 2004 or newer) or Windows 11, 64-bit.
-- An NVIDIA, AMD or Intel GPU with hardware encoding is recommended. Without one, Mrko REC falls back to the CPU automatically.
+**Does it cost FPS?** Recording runs on your graphics card's video encoder, so the effect on your game is small.
 
-### 🖼️ Screenshots
+**Is it safe with anti-cheat?** It injects nothing into the game and never reads its memory. It captures the screen, and highlights use the screen or the games' official interfaces.
 
-<p align="center">
-  <img src="assets/screenshots/audio-en.png" alt="Audio & Tracks" width="49%">
-  <img src="assets/screenshots/editor-en.png" alt="Clip editor" width="49%">
-  <img src="assets/screenshots/video-en.png" alt="Video & Quality" width="49%">
-  <img src="assets/screenshots/mic-en.png" alt="Mic Filters" width="49%">
-</p>
+**Where do my clips go?** To a folder you choose on your PC. The app goes online only for things like updates, game pictures and the Discord status, or when you share something yourself.
 
-### 💬 Support & contact
+**What do I need?** Windows 10 (2004 or newer) or Windows 11, 64-bit. An NVIDIA, AMD or Intel graphics card is recommended; without one it uses the CPU.
 
-- Discord server: **[Join here](https://discord.gg/SfpQg5dCC2)**
-- Email: kathiry34@gmail.com
-- Found a bug or have an idea? Open an **[Issue](https://github.com/xMrko/Mrko-REC/issues)**.
+### Contact and support
 
-### ❤️ Support Mrko REC
+**[Discord server](https://discord.gg/SfpQg5dCC2)** &nbsp;•&nbsp; **[Report a problem](https://github.com/xMrko/Mrko-REC/issues)** &nbsp;•&nbsp; kathiry34@gmail.com
 
-Mrko REC is completely free and will stay free. If you enjoy it and want to support its development, you can tip on **[my Creators page](https://creators.sa/xmrko)** (Apple Pay, Google Pay, Visa, Mastercard, Mada, PayPal). Every bit helps 🙏
+Mrko REC is free and will stay free. If you like it, you can **[support me here](https://creators.sa/xmrko)**.
 
 ---
 
 <p align="center">
-  <sub>Mrko REC uses <a href="https://ffmpeg.org">FFmpeg</a> (GPL v3) and .NET (MIT). See <code>licenses</code> in the install folder for details.<br>
+  <sub>Mrko REC uses <a href="https://ffmpeg.org">FFmpeg</a> (GPL v3) and .NET (MIT). See the <code>licenses</code> folder where the app is installed.<br>
   © 2026 Mrko. Free to use, see the Terms in the app.</sub>
 </p>
