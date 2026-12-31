@@ -86,14 +86,14 @@
   <img src="assets/1.4/themes-ar.png" alt="الثيمات" width="49%">
 </p>
 
-### الجديد في 1.4
+### الجديد في 1.5
 
-- شكل جديد كامل بالأسود والذهبي، وشعار جديد.
-- المحرر صار أخف بكثير على الجهاز، خصوصًا مع الفلاتر، وحفظ المقاطع الطولية أسرع.
-- انتقالات جديدة تشتغل من أول مرة.
-- ملخص بعد كل جلسة لعب، وعلامة على اللحظة أثناء التسجيل (<kbd dir="ltr">Alt + F7</kbd>).
-- شغّل مقاطعك على التلفزيون.
-- ثيمات أكثر، وتقدر تسوي ثيمك بألوانك.
+- محرك صورة جديد: المشغل والمحرر أخف بكثير على المعالج، والسحب والتنقل أسلس.
+- حط صور ومقاطع داخل مقطعك، واختار حجم الملف بالميقا أو شكل جاهز لتيك توك ويوتيوب وديسكورد.
+- اكتم أو قص أي صوت لحاله، حتى الديسكورد.
+- تكبير الدقة 2x و4x، وشيل النويز، وفلتر واقعي جديد.
+- الحفظ بالصوت صار صعب يشتغل بالغلط، وتقدر تعلّمه صوتك.
+- التسجيل اللي ينقطع بسبب كراش يرجع لك أول ما تفتح البرنامج.
 
 ### التثبيت
 
@@ -103,6 +103,8 @@
 
 > **طلعت لك رسالة "Windows protected your PC"؟**
 > تطلع لأن النسخة اللي من هنا مو موقّعة بشهادة مدفوعة. اضغط **More info** ثم **Run anyway**. نسخة المتجر ما تطلع معها هالرسالة.
+>
+> **ما فيه زر "Run anyway"؟** يعني ميزة **Smart App Control** شغّالة بويندوز 11 عندك، وهي توقف أي برنامج مو موقّع. لا تطفّيها، ثبّت البرنامج من [متجر مايكروسوفت](https://apps.microsoft.com/detail/9NZL7MX20D9B).
 
 ### الاختصارات
 
@@ -128,7 +130,7 @@
 
 ### تواصل وادعم
 
-**[سيرفر الدسكورد](https://discord.gg/SfpQg5dCC2)** &nbsp;•&nbsp; **[بلّغ عن مشكلة](https://github.com/xMrko/Mrko-REC/issues)** &nbsp;•&nbsp; kathiry34@gmail.com
+**[سيرفر الدسكورد](https://discord.gg/SfpQg5dCC2)** &nbsp;•&nbsp; **[بلّغ عن مشكلة](https://github.com/xMrko/Mrko-REC/issues)** &nbsp;•&nbsp; mrkorec.app@gmail.com
 
 البرنامج مجاني وبيبقى مجاني. إذا عجبك، تقدر **[تدعمني من هنا](https://creators.sa/xmrko)**.
 
@@ -205,14 +207,14 @@ Each game gets its own folder, with search and favorites. Watch in the app, copy
   <img src="assets/1.4/themes-en.png" alt="Themes" width="49%">
 </p>
 
-### New in 1.4
+### New in 1.5
 
-- A completely new black and gold look, with a new logo.
-- A much lighter editor, especially with filters on, and faster saving for vertical clips.
-- New transitions that play right the first time.
-- A summary after every play session, and a key that marks the moment while recording (`Alt` + `F7`).
-- Play your clips on your TV.
-- More themes, or make your own with your colors.
+- A new picture engine: the player and the editor are far lighter on your processor, and jumping or dragging is smoother.
+- Put pictures and other clips inside your clip, and pick the file size in MB or a ready shape for TikTok, YouTube and Discord.
+- Mute or cut every sound on its own, Discord too.
+- Upscale 2x or 4x, remove noise, and a new realistic filter.
+- Voice save is much harder to set off by accident, and you can teach it your voice.
+- A recording cut off by a crash is brought back the next time you open the app.
 
 ### Install
 
@@ -222,6 +224,8 @@ Each game gets its own folder, with search and favorites. Watch in the app, copy
 
 > **Seeing "Windows protected your PC"?**
 > It appears because the download here isn't signed with a paid certificate. Click **More info**, then **Run anyway**. The Store version doesn't show this message.
+>
+> **No "Run anyway" button?** Then **Smart App Control** is on in your Windows 11, and it stops every program that isn't signed. Leave it on and install from the [Microsoft Store](https://apps.microsoft.com/detail/9NZL7MX20D9B) instead.
 
 ### Shortcuts
 
@@ -247,7 +251,7 @@ You can change them all on the **Shortcuts** page.
 
 ### Contact and support
 
-**[Discord server](https://discord.gg/SfpQg5dCC2)** &nbsp;•&nbsp; **[Report a problem](https://github.com/xMrko/Mrko-REC/issues)** &nbsp;•&nbsp; kathiry34@gmail.com
+**[Discord server](https://discord.gg/SfpQg5dCC2)** &nbsp;•&nbsp; **[Report a problem](https://github.com/xMrko/Mrko-REC/issues)** &nbsp;•&nbsp; mrkorec.app@gmail.com
 
 Mrko REC is free and will stay free. If you like it, you can **[support me here](https://creators.sa/xmrko)**.
 
